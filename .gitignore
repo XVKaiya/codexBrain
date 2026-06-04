@@ -1,0 +1,24 @@
+# --- public things ---------------------------------------------------------
+# keep the public repo tiny: only the compressed vault and loader are tracked
+vault.tar.xz
+vault.tar.xz.tmp
+
+# --- maintainer-only -------------------------------------------------------
+pack.sh
+commit.sh
+
+# --- alternate git dir (sandbox tmpfs blocks .git) -------------------------
+.codex-brain-git/
+
+# --- obsidian scratch ------------------------------------------------------
+.obsidian/
+.trash/
+.agents/
+.codex/
+
+# --- python caches ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
